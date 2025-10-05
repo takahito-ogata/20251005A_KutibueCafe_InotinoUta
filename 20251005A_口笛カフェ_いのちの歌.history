@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UndoHistory>
+  <UndoTransaction tv-sec="1759639011" tv-usec="15238" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1110" left-frame="0" y-origin="64">
+        <Selection>
+          <StripableView id="170"/>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1110" left-frame="0" y-origin="64">
+        <Selection>
+          <StripableView id="170"/>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639011" tv-usec="943743" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1110" left-frame="0" y-origin="64">
+        <Selection>
+          <StripableView id="170"/>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1110" left-frame="0" y-origin="64">
+        <Selection>
+          <StripableView id="170"/>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639505" tv-usec="891760" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639506" tv-usec="443291" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639506" tv-usec="889873" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639507" tv-usec="152918" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639507" tv-usec="373591" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639507" tv-usec="623191" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639507" tv-usec="853215" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639508" tv-usec="103592" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639508" tv-usec="323079" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639508" tv-usec="542760" name="ロケーションを先に動かす">
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="249" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="7055" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639832" tv-usec="425028" name="マーカーを削除">
+    <MementoCommand obj-id="58" type-name="ARDOUR::Locations">
+      <Locations>
+        <Location id="275" name="session" start="a0" end="a72421361040" flags="IsSessionRange" locked="0" timestamp="1759607934" cue="0"/>
+        <Location id="1997" name="マーク1" start="a49377447000" end="a49377447000" flags="IsMark" locked="0" timestamp="1759618913" cue="0"/>
+        <Location id="2068" name="パンチ" start="a51896244960" end="a55987172640" flags="IsAutoPunch" locked="0" timestamp="1759619516" cue="0"/>
+        <Location id="4197" name="ループ" start="a49374654000" end="a56455255920" flags="IsAutoLoop" locked="0" timestamp="1759626772" cue="0"/>
+        <Location id="7055" name="マーク2" start="a68720571360" end="a68720571360" flags="IsMark" locked="0" timestamp="1759635979" cue="0"/>
+      </Locations>
+      <Locations>
+        <Location id="275" name="session" start="a0" end="a72421361040" flags="IsSessionRange" locked="0" timestamp="1759607934" cue="0"/>
+        <Location id="1997" name="マーク1" start="a49377447000" end="a49377447000" flags="IsMark" locked="0" timestamp="1759618913" cue="0"/>
+        <Location id="2068" name="パンチ" start="a51896244960" end="a55987172640" flags="IsAutoPunch" locked="0" timestamp="1759619516" cue="0"/>
+        <Location id="4197" name="ループ" start="a49374654000" end="a56455255920" flags="IsAutoLoop" locked="0" timestamp="1759626772" cue="0"/>
+      </Locations>
+    </MementoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="7698" left-frame="0" y-origin="64">
+        <Selection/>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="7698" left-frame="0" y-origin="64">
+        <Selection/>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639878" tv-usec="980581" name="マーカーを追加">
+    <MementoCommand obj-id="58" type-name="ARDOUR::Locations">
+      <Locations>
+        <Location id="275" name="session" start="a0" end="a72421361040" flags="IsSessionRange" locked="0" timestamp="1759607934" cue="0"/>
+        <Location id="1997" name="マーク1" start="a49377447000" end="a49377447000" flags="IsMark" locked="0" timestamp="1759618913" cue="0"/>
+        <Location id="2068" name="パンチ" start="a51896244960" end="a55987172640" flags="IsAutoPunch" locked="0" timestamp="1759619516" cue="0"/>
+        <Location id="4197" name="ループ" start="a49374654000" end="a56455255920" flags="IsAutoLoop" locked="0" timestamp="1759626772" cue="0"/>
+      </Locations>
+      <Locations>
+        <Location id="275" name="session" start="a0" end="a72421361040" flags="IsSessionRange" locked="0" timestamp="1759607934" cue="0"/>
+        <Location id="1997" name="マーク1" start="a49377447000" end="a49377447000" flags="IsMark" locked="0" timestamp="1759618913" cue="0"/>
+        <Location id="2068" name="パンチ" start="a51896244960" end="a55987172640" flags="IsAutoPunch" locked="0" timestamp="1759619516" cue="0"/>
+        <Location id="4197" name="ループ" start="a49374654000" end="a56455255920" flags="IsAutoLoop" locked="0" timestamp="1759626772" cue="0"/>
+        <Location id="9975" name="マーク2" start="a21138400080" end="a21138400080" flags="IsMark" locked="0" timestamp="1759639878" cue="0"/>
+      </Locations>
+    </MementoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="7698" left-frame="0" y-origin="64">
+        <Selection/>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="7698" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="9975" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1759639883" tv-usec="739370" name="マーカーを削除">
+    <MementoCommand obj-id="58" type-name="ARDOUR::Locations">
+      <Locations>
+        <Location id="275" name="session" start="a0" end="a72421361040" flags="IsSessionRange" locked="0" timestamp="1759607934" cue="0"/>
+        <Location id="1997" name="マーク1" start="a49377447000" end="a49377447000" flags="IsMark" locked="0" timestamp="1759618913" cue="0"/>
+        <Location id="2068" name="パンチ" start="a51896244960" end="a55987172640" flags="IsAutoPunch" locked="0" timestamp="1759619516" cue="0"/>
+        <Location id="4197" name="ループ" start="a49374654000" end="a56455255920" flags="IsAutoLoop" locked="0" timestamp="1759626772" cue="0"/>
+        <Location id="9975" name="マーク2" start="a21138400080" end="a21138400080" flags="IsMark" locked="0" timestamp="1759639878" cue="0"/>
+      </Locations>
+      <Locations>
+        <Location id="275" name="session" start="a0" end="a72421361040" flags="IsSessionRange" locked="0" timestamp="1759607934" cue="0"/>
+        <Location id="1997" name="マーク1" start="a49377447000" end="a49377447000" flags="IsMark" locked="0" timestamp="1759618913" cue="0"/>
+        <Location id="2068" name="パンチ" start="a51896244960" end="a55987172640" flags="IsAutoPunch" locked="0" timestamp="1759619516" cue="0"/>
+        <Location id="4197" name="ループ" start="a49374654000" end="a56455255920" flags="IsAutoLoop" locked="0" timestamp="1759626772" cue="0"/>
+      </Locations>
+    </MementoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="7698" left-frame="0" y-origin="64">
+        <Selection>
+          <Marker id="9975" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="7698" left-frame="0" y-origin="64">
+        <Selection/>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+</UndoHistory>
